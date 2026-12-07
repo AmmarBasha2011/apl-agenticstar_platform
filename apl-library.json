@@ -2,7 +2,7 @@
   "name": "agenticstar_platform",
   "package": "agenticstar-platform",
   "version": "1.0.0",
-  "title": "مكتبة agenticstar_platform — مكتبة agenticstar_platform للغة APL للغة APL",
+  "title": "مكتبة agenticstar_platform للغة APL",
   "description": "مكتبة agenticstar_platform للغة APL. كلمات عربية للغة APL تلف حزمة agenticstar_platform.",
   "entry": "agenticstar_platform_funcs.py",
   "license": "PSF-2.0",
